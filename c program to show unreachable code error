@@ -1,0 +1,22 @@
+#include <stdio.h>
+int example_function() {
+    printf("This is the start of the function.\n");
+    return 1;
+    printf("This line is unreachable code.\n"); 
+    int x = 5;
+    x = x + 1; 
+    
+    return 20; 
+}
+void infinite_loop_example() {
+    int i = 0;
+    while (1) { 
+        printf("Looping...\n");
+    }
+    printf("This print statement is after an infinite loop.\n"); 
+}
+int main() {
+    int result = example_function();
+    printf("Function returned: %d\n\n", result);
+   return 0;
+}
